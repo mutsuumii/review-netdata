@@ -1,0 +1,797 @@
+{
+  "source_repo": "netdata/netdata",
+  "source_url": "https://github.com/netdata/netdata",
+  "audit_date": "2026-12-07T09:39:29.948493",
+  "scanner_version": "1.3.0",
+  "findings_count": 98,
+  "severity_breakdown": {
+    "HIGH": 47,
+    "CRITICAL": 51
+  },
+  "findings": [
+    {
+      "id": "C-NULLDEREF-001",
+      "name": "Missing NULL check after allocation",
+      "severity": "HIGH",
+      "cwe": "CWE-476",
+      "file": "src/libnetdata/locks/benchmark.c",
+      "line": 353
+    },
+    {
+      "id": "C-FMT-001",
+      "name": "Format string vulnerability",
+      "severity": "CRITICAL",
+      "cwe": "CWE-134",
+      "file": "src/libnetdata/aral/aral.c",
+      "line": 1562
+    },
+    {
+      "id": "C-INT-001",
+      "name": "Integer overflow in size calculation",
+      "severity": "HIGH",
+      "cwe": "CWE-190",
+      "file": "src/libnetdata/aral/aral.c",
+      "line": 2345
+    },
+    {
+      "id": "C-NULLDEREF-001",
+      "name": "Missing NULL check after allocation",
+      "severity": "HIGH",
+      "cwe": "CWE-476",
+      "file": "src/libnetdata/aral/aral.c",
+      "line": 1663
+    },
+    {
+      "id": "C-NULLDEREF-001",
+      "name": "Missing NULL check after allocation",
+      "severity": "HIGH",
+      "cwe": "CWE-476",
+      "file": "src/libnetdata/aral/aral.c",
+      "line": 1727
+    },
+    {
+      "id": "C-NULLDEREF-001",
+      "name": "Missing NULL check after allocation",
+      "severity": "HIGH",
+      "cwe": "CWE-476",
+      "file": "src/libnetdata/aral/aral.c",
+      "line": 2347
+    },
+    {
+      "id": "C-NULLDEREF-001",
+      "name": "Missing NULL check after allocation",
+      "severity": "HIGH",
+      "cwe": "CWE-476",
+      "file": "src/libnetdata/aral/aral.c",
+      "line": 2376
+    },
+    {
+      "id": "C-NULLDEREF-001",
+      "name": "Missing NULL check after allocation",
+      "severity": "HIGH",
+      "cwe": "CWE-476",
+      "file": "src/libnetdata/aral/aral.c",
+      "line": 2392
+    },
+    {
+      "id": "C-NULLDEREF-001",
+      "name": "Missing NULL check after allocation",
+      "severity": "HIGH",
+      "cwe": "CWE-476",
+      "file": "src/libnetdata/aral/aral.c",
+      "line": 2403
+    },
+    {
+      "id": "C-NULLDEREF-001",
+      "name": "Missing NULL check after allocation",
+      "severity": "HIGH",
+      "cwe": "CWE-476",
+      "file": "src/libnetdata/aral/aral.c",
+      "line": 2423
+    },
+    {
+      "id": "C-NULLDEREF-001",
+      "name": "Missing NULL check after allocation",
+      "severity": "HIGH",
+      "cwe": "CWE-476",
+      "file": "src/libnetdata/aral/aral.c",
+      "line": 2446
+    },
+    {
+      "id": "C-FMT-001",
+      "name": "Format string vulnerability",
+      "severity": "CRITICAL",
+      "cwe": "CWE-134",
+      "file": "src/collectors/log2journal/log2journal-json.c",
+      "line": 49
+    },
+    {
+      "id": "C-FMT-001",
+      "name": "Format string vulnerability",
+      "severity": "CRITICAL",
+      "cwe": "CWE-134",
+      "file": "src/collectors/log2journal/log2journal-json.c",
+      "line": 64
+    },
+    {
+      "id": "C-FMT-001",
+      "name": "Format string vulnerability",
+      "severity": "CRITICAL",
+      "cwe": "CWE-134",
+      "file": "src/collectors/log2journal/log2journal-json.c",
+      "line": 78
+    },
+    {
+      "id": "C-FMT-001",
+      "name": "Format string vulnerability",
+      "severity": "CRITICAL",
+      "cwe": "CWE-134",
+      "file": "src/collectors/log2journal/log2journal-json.c",
+      "line": 92
+    },
+    {
+      "id": "C-FMT-001",
+      "name": "Format string vulnerability",
+      "severity": "CRITICAL",
+      "cwe": "CWE-134",
+      "file": "src/collectors/log2journal/log2journal-json.c",
+      "line": 101
+    },
+    {
+      "id": "C-FMT-001",
+      "name": "Format string vulnerability",
+      "severity": "CRITICAL",
+      "cwe": "CWE-134",
+      "file": "src/collectors/log2journal/log2journal-json.c",
+      "line": 161
+    },
+    {
+      "id": "C-FMT-001",
+      "name": "Format string vulnerability",
+      "severity": "CRITICAL",
+      "cwe": "CWE-134",
+      "file": "src/collectors/log2journal/log2journal-json.c",
+      "line": 291
+    },
+    {
+      "id": "C-FMT-001",
+      "name": "Format string vulnerability",
+      "severity": "CRITICAL",
+      "cwe": "CWE-134",
+      "file": "src/collectors/log2journal/log2journal-json.c",
+      "line": 316
+    },
+    {
+      "id": "C-FMT-001",
+      "name": "Format string vulnerability",
+      "severity": "CRITICAL",
+      "cwe": "CWE-134",
+      "file": "src/collectors/log2journal/log2journal-json.c",
+      "line": 336
+    },
+    {
+      "id": "C-FMT-001",
+      "name": "Format string vulnerability",
+      "severity": "CRITICAL",
+      "cwe": "CWE-134",
+      "file": "src/collectors/log2journal/log2journal-json.c",
+      "line": 366
+    },
+    {
+      "id": "C-FMT-001",
+      "name": "Format string vulnerability",
+      "severity": "CRITICAL",
+      "cwe": "CWE-134",
+      "file": "src/collectors/log2journal/log2journal-json.c",
+      "line": 382
+    },
+    {
+      "id": "C-FMT-001",
+      "name": "Format string vulnerability",
+      "severity": "CRITICAL",
+      "cwe": "CWE-134",
+      "file": "src/collectors/log2journal/log2journal-json.c",
+      "line": 422
+    },
+    {
+      "id": "C-FMT-001",
+      "name": "Format string vulnerability",
+      "severity": "CRITICAL",
+      "cwe": "CWE-134",
+      "file": "src/collectors/log2journal/log2journal-json.c",
+      "line": 447
+    },
+    {
+      "id": "C-FMT-001",
+      "name": "Format string vulnerability",
+      "severity": "CRITICAL",
+      "cwe": "CWE-134",
+      "file": "src/collectors/log2journal/log2journal-json.c",
+      "line": 498
+    },
+    {
+      "id": "C-FMT-001",
+      "name": "Format string vulnerability",
+      "severity": "CRITICAL",
+      "cwe": "CWE-134",
+      "file": "src/collectors/log2journal/log2journal-json.c",
+      "line": 505
+    },
+    {
+      "id": "C-FMT-001",
+      "name": "Format string vulnerability",
+      "severity": "CRITICAL",
+      "cwe": "CWE-134",
+      "file": "src/collectors/log2journal/log2journal-json.c",
+      "line": 529
+    },
+    {
+      "id": "C-FMT-001",
+      "name": "Format string vulnerability",
+      "severity": "CRITICAL",
+      "cwe": "CWE-134",
+      "file": "src/collectors/log2journal/log2journal-json.c",
+      "line": 660
+    },
+    {
+      "id": "C-FMT-001",
+      "name": "Format string vulnerability",
+      "severity": "CRITICAL",
+      "cwe": "CWE-134",
+      "file": "src/collectors/systemd-journal.plugin/systemd-journal-execute.h",
+      "line": 744
+    },
+    {
+      "id": "C-FMT-001",
+      "name": "Format string vulnerability",
+      "severity": "CRITICAL",
+      "cwe": "CWE-134",
+      "file": "src/collectors/systemd-journal.plugin/systemd-journal-execute.h",
+      "line": 751
+    },
+    {
+      "id": "C-FMT-001",
+      "name": "Format string vulnerability",
+      "severity": "CRITICAL",
+      "cwe": "CWE-134",
+      "file": "src/collectors/systemd-journal.plugin/systemd-journal-execute.h",
+      "line": 762
+    },
+    {
+      "id": "C-FMT-001",
+      "name": "Format string vulnerability",
+      "severity": "CRITICAL",
+      "cwe": "CWE-134",
+      "file": "src/web/api/v1/api_v1_context.c",
+      "line": 39
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "src/web/api/v1/api_v1_context.c",
+      "line": 57
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "src/web/api/v1/api_v1_context.c",
+      "line": 63
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "src/web/api/v1/api_v1_context.c",
+      "line": 64
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "src/web/api/v1/api_v1_context.c",
+      "line": 65
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "src/aclk/aclk_rx_msgs.c",
+      "line": 153
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "src/streaming/stream-path.c",
+      "line": 686
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "src/streaming/stream-path.c",
+      "line": 689
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "src/streaming/stream-path.c",
+      "line": 690
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "src/registry/registry_init.c",
+      "line": 213
+    },
+    {
+      "id": "C-FMT-001",
+      "name": "Format string vulnerability",
+      "severity": "CRITICAL",
+      "cwe": "CWE-134",
+      "file": "src/aclk/aclk.c",
+      "line": 308
+    },
+    {
+      "id": "C-FMT-001",
+      "name": "Format string vulnerability",
+      "severity": "CRITICAL",
+      "cwe": "CWE-134",
+      "file": "src/aclk/aclk.c",
+      "line": 1192
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "src/aclk/aclk.c",
+      "line": 151
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "src/aclk/aclk.c",
+      "line": 153
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "src/aclk/aclk.c",
+      "line": 186
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "src/aclk/aclk.c",
+      "line": 193
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "src/aclk/aclk.c",
+      "line": 206
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "src/aclk/aclk.c",
+      "line": 209
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "src/aclk/aclk.c",
+      "line": 211
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "src/aclk/aclk.c",
+      "line": 1051
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "src/aclk/aclk.c",
+      "line": 1099
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "src/aclk/aclk.c",
+      "line": 1286
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "src/go/plugin/ebpf/internal/shm/reader_libbpf.c",
+      "line": 43
+    },
+    {
+      "id": "C-NULLDEREF-001",
+      "name": "Missing NULL check after allocation",
+      "severity": "HIGH",
+      "cwe": "CWE-476",
+      "file": "src/go/plugin/ebpf/internal/shm/reader_libbpf.c",
+      "line": 49
+    },
+    {
+      "id": "PY-DESER-001",
+      "name": "Insecure deserialization",
+      "severity": "CRITICAL",
+      "cwe": "CWE-502",
+      "file": "integrations/tests/test_descriptions.py",
+      "line": 968
+    },
+    {
+      "id": "PY-DESER-001",
+      "name": "Insecure deserialization",
+      "severity": "CRITICAL",
+      "cwe": "CWE-502",
+      "file": "integrations/tests/test_descriptions.py",
+      "line": 978
+    },
+    {
+      "id": "PY-DESER-001",
+      "name": "Insecure deserialization",
+      "severity": "CRITICAL",
+      "cwe": "CWE-502",
+      "file": "integrations/tests/test_descriptions.py",
+      "line": 996
+    },
+    {
+      "id": "PY-DESER-001",
+      "name": "Insecure deserialization",
+      "severity": "CRITICAL",
+      "cwe": "CWE-502",
+      "file": "integrations/tests/test_descriptions.py",
+      "line": 997
+    },
+    {
+      "id": "PY-DESER-001",
+      "name": "Insecure deserialization",
+      "severity": "CRITICAL",
+      "cwe": "CWE-502",
+      "file": "integrations/tests/test_descriptions.py",
+      "line": 1108
+    },
+    {
+      "id": "PY-DESER-001",
+      "name": "Insecure deserialization",
+      "severity": "CRITICAL",
+      "cwe": "CWE-502",
+      "file": "integrations/tests/test_descriptions.py",
+      "line": 1421
+    },
+    {
+      "id": "PY-DESER-001",
+      "name": "Insecure deserialization",
+      "severity": "CRITICAL",
+      "cwe": "CWE-502",
+      "file": "integrations/tests/test_descriptions.py",
+      "line": 1441
+    },
+    {
+      "id": "PY-DESER-001",
+      "name": "Insecure deserialization",
+      "severity": "CRITICAL",
+      "cwe": "CWE-502",
+      "file": "integrations/tests/test_descriptions.py",
+      "line": 1499
+    },
+    {
+      "id": "PY-DESER-001",
+      "name": "Insecure deserialization",
+      "severity": "CRITICAL",
+      "cwe": "CWE-502",
+      "file": "integrations/tests/test_descriptions.py",
+      "line": 1507
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "src/web/api/tests/api-v3-settings-test.c",
+      "line": 82
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "src/web/api/tests/api-v3-settings-test.c",
+      "line": 109
+    },
+    {
+      "id": "C-BOF-001",
+      "name": "Buffer overflow via unsafe string function",
+      "severity": "CRITICAL",
+      "cwe": "CWE-120",
+      "file": "src/collectors/tc.plugin/plugin_tc.c",
+      "line": 965
+    },
+    {
+      "id": "C-CMDI-001",
+      "name": "Command injection via system()/popen()",
+      "severity": "CRITICAL",
+      "cwe": "CWE-78",
+      "file": "src/collectors/tc.plugin/plugin_tc.c",
+      "line": 886
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "src/collectors/tc.plugin/plugin_tc.c",
+      "line": 982
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "src/collectors/tc.plugin/plugin_tc.c",
+      "line": 996
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "src/collectors/tc.plugin/plugin_tc.c",
+      "line": 1094
+    },
+    {
+      "id": "C-FMT-001",
+      "name": "Format string vulnerability",
+      "severity": "CRITICAL",
+      "cwe": "CWE-134",
+      "file": "src/web/api/web_api.c",
+      "line": 110
+    },
+    {
+      "id": "C-FMT-001",
+      "name": "Format string vulnerability",
+      "severity": "CRITICAL",
+      "cwe": "CWE-134",
+      "file": "src/web/api/web_api.c",
+      "line": 170
+    },
+    {
+      "id": "C-FMT-001",
+      "name": "Format string vulnerability",
+      "severity": "CRITICAL",
+      "cwe": "CWE-134",
+      "file": "src/web/api/web_api.c",
+      "line": 189
+    },
+    {
+      "id": "C-FMT-001",
+      "name": "Format string vulnerability",
+      "severity": "CRITICAL",
+      "cwe": "CWE-134",
+      "file": "src/daemon/config/netdata-conf-db.c",
+      "line": 152
+    },
+    {
+      "id": "C-FMT-001",
+      "name": "Format string vulnerability",
+      "severity": "CRITICAL",
+      "cwe": "CWE-134",
+      "file": "src/daemon/config/netdata-conf-db.c",
+      "line": 161
+    },
+    {
+      "id": "C-FMT-001",
+      "name": "Format string vulnerability",
+      "severity": "CRITICAL",
+      "cwe": "CWE-134",
+      "file": "src/daemon/config/netdata-conf-db.c",
+      "line": 162
+    },
+    {
+      "id": "C-FMT-001",
+      "name": "Format string vulnerability",
+      "severity": "CRITICAL",
+      "cwe": "CWE-134",
+      "file": "src/daemon/config/netdata-conf-db.c",
+      "line": 163
+    },
+    {
+      "id": "C-BOF-001",
+      "name": "Buffer overflow via unsafe string function",
+      "severity": "CRITICAL",
+      "cwe": "CWE-120",
+      "file": "src/libnetdata/yaml/yaml.c",
+      "line": 557
+    },
+    {
+      "id": "C-BOF-001",
+      "name": "Buffer overflow via unsafe string function",
+      "severity": "CRITICAL",
+      "cwe": "CWE-120",
+      "file": "src/libnetdata/yaml/yaml.c",
+      "line": 569
+    },
+    {
+      "id": "C-FMT-001",
+      "name": "Format string vulnerability",
+      "severity": "CRITICAL",
+      "cwe": "CWE-134",
+      "file": "src/web/server/web_client-unittest.c",
+      "line": 899
+    },
+    {
+      "id": "C-FMT-001",
+      "name": "Format string vulnerability",
+      "severity": "CRITICAL",
+      "cwe": "CWE-134",
+      "file": "src/web/server/web_client-unittest.c",
+      "line": 1057
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "src/web/server/web_client-unittest.c",
+      "line": 166
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "src/web/server/web_client-unittest.c",
+      "line": 409
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "src/web/server/web_client-unittest.c",
+      "line": 830
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "src/web/server/web_client-unittest.c",
+      "line": 942
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "src/web/server/web_client-unittest.c",
+      "line": 1101
+    },
+    {
+      "id": "PY-DESER-001",
+      "name": "Insecure deserialization",
+      "severity": "CRITICAL",
+      "cwe": "CWE-502",
+      "file": "docs/.map/validate_map_schema.py",
+      "line": 59
+    },
+    {
+      "id": "C-BOF-001",
+      "name": "Buffer overflow via unsafe string function",
+      "severity": "CRITICAL",
+      "cwe": "CWE-120",
+      "file": "src/database/rrdhost-labels.c",
+      "line": 176
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "src/database/rrdhost-labels.c",
+      "line": 452
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "src/database/rrdhost-labels.c",
+      "line": 481
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "src/database/rrdhost-labels.c",
+      "line": 522
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "src/database/rrdhost-labels.c",
+      "line": 581
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "src/database/rrdhost-labels.c",
+      "line": 597
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "src/database/rrdhost-labels.c",
+      "line": 662
+    },
+    {
+      "id": "C-FMT-001",
+      "name": "Format string vulnerability",
+      "severity": "CRITICAL",
+      "cwe": "CWE-134",
+      "file": "src/web/server/web_client.c",
+      "line": 491
+    },
+    {
+      "id": "C-FMT-001",
+      "name": "Format string vulnerability",
+      "severity": "CRITICAL",
+      "cwe": "CWE-134",
+      "file": "src/web/server/web_client.c",
+      "line": 676
+    },
+    {
+      "id": "C-FMT-001",
+      "name": "Format string vulnerability",
+      "severity": "CRITICAL",
+      "cwe": "CWE-134",
+      "file": "src/web/server/web_client.c",
+      "line": 1584
+    }
+  ]
+}
